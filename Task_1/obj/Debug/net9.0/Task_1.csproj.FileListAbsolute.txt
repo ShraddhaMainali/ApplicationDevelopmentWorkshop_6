@@ -1,0 +1,14 @@
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.AssemblyInfoInputs.cache
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.AssemblyInfo.cs
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.csproj.CoreCompileInputs.cache
+D:\Third year\Application Development\Workshop_6\Task_1\bin\Debug\net9.0\Task_1.exe
+D:\Third year\Application Development\Workshop_6\Task_1\bin\Debug\net9.0\Task_1.deps.json
+D:\Third year\Application Development\Workshop_6\Task_1\bin\Debug\net9.0\Task_1.runtimeconfig.json
+D:\Third year\Application Development\Workshop_6\Task_1\bin\Debug\net9.0\Task_1.dll
+D:\Third year\Application Development\Workshop_6\Task_1\bin\Debug\net9.0\Task_1.pdb
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.dll
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\refint\Task_1.dll
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.pdb
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\Task_1.genruntimeconfig.cache
+D:\Third year\Application Development\Workshop_6\Task_1\obj\Debug\net9.0\ref\Task_1.dll
